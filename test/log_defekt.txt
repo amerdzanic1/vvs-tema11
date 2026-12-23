@@ -1,0 +1,47 @@
+Godot Engine v4.7.stable.official.5b4e0cb0f - https://godotengine.org
+
+---  GUT  ---
+[INFO]:  using [/root/.local/share/godot/app_userdata/Hierarchical Finite State Machine] for temporary output.
+Godot version:  4.7.0
+GUT version:  9.6.1
+
+
+res://test/test_fsm.gd
+* test_01_pocetno_stanje_idle
+* test_02_idle_u_move
+* test_03_skok_iz_idle
+* test_04_nema_duplog_skoka
+* test_05_visina_nikad_negativna_i_slijetanje
+* test_06_brzina_u_granicama
+* test_07_napad_se_ne_ponavlja
+* test_08_nema_skoka_dok_traje_stagger
+* test_09_nema_napada_dok_traje_stagger
+    [Failed]:  ["Attack"] expected to equal ["Stagger"]:  
+      at line 68
+8/9 passed.
+
+
+
+
+==============================================
+= Run Summary
+==============================================
+
+res://test/test_fsm.gd
+- test_09_nema_napada_dok_traje_stagger
+    [Failed]:  ["Attack"] expected to equal ["Stagger"]:  
+          at line 68
+
+Totals
+------
+Scripts               1
+Tests                 9
+Passing Tests         8
+Failing Tests         1
+Asserts           81/82
+Time              0.483s
+
+
+---- 1 failing tests ----
+GUT 9.7.1:  https://github.com/bitwes/Gut/releases/tag/v9.7.1 is now available!
+
