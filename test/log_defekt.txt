@@ -6,6 +6,27 @@ Godot version:  4.7.0
 GUT version:  9.6.1
 
 
+res://test/test_ai.gd
+* test_ai1_jump_i_smjer
+* test_ai2_skok_na_zadnjem_frejmu
+* test_ai3_tri_skoka_u_zraku
+* test_ai4_napad_pred_kraj_staggera
+    [Failed]:  ["Attack"] expected to equal ["Stagger"]:  
+      at line 55
+    [Failed]:  ["Attack"] expected to equal ["Idle"]:  
+      at line 57
+* test_ai5_napad_i_stagger_isti_frejm
+    --- Awaiting 90 physics frames  ---
+    --- Awaiting 120 physics frames  ---
+* test_ai6_spam_napada_daje_kombo
+    Najveci kombo: 1
+* test_ai7_skok_iz_napada
+* test_ai8_jump_pa_attack_isti_frejm
+* test_dodatni_napad_u_skoku_vraca_u_skok
+    --- Awaiting 150 physics frames  ---
+8/9 passed.
+
+
 res://test/test_fsm.gd
 * test_01_pocetno_stanje_idle
 * test_02_idle_u_move
@@ -27,6 +48,13 @@ res://test/test_fsm.gd
 = Run Summary
 ==============================================
 
+res://test/test_ai.gd
+- test_ai4_napad_pred_kraj_staggera
+    [Failed]:  ["Attack"] expected to equal ["Stagger"]:  
+          at line 55
+    [Failed]:  ["Attack"] expected to equal ["Idle"]:  
+          at line 57
+
 res://test/test_fsm.gd
 - test_09_nema_napada_dok_traje_stagger
     [Failed]:  ["Attack"] expected to equal ["Stagger"]:  
@@ -34,14 +62,14 @@ res://test/test_fsm.gd
 
 Totals
 ------
-Scripts               1
-Tests                 9
-Passing Tests         8
-Failing Tests         1
-Asserts           81/82
-Time              0.483s
+Scripts               2
+Tests                18
+Passing Tests        16
+Failing Tests         2
+Asserts           94/97
+Time              6.511s
 
 
----- 1 failing tests ----
+---- 2 failing tests ----
 GUT 9.7.1:  https://github.com/bitwes/Gut/releases/tag/v9.7.1 is now available!
 
