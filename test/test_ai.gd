@@ -50,7 +50,7 @@ func test_ai3_tri_skoka_u_zraku():
 	assert_eq(sm.states_stack.size(), 2)
 
 func test_ai4_napad_pred_kraj_staggera():
-	sm._change_state("stagger")
+	press("simulate_damage")
 	press("attack")
 	assert_eq(name_now(), "Stagger")
 	sm._on_animation_finished("stagger")

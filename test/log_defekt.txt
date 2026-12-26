@@ -39,7 +39,10 @@ res://test/test_fsm.gd
 * test_09_nema_napada_dok_traje_stagger
     [Failed]:  ["Attack"] expected to equal ["Stagger"]:  
       at line 68
-8/9 passed.
+* test_10_skok_iz_idle_ima_kontrolu_u_zraku
+    [Failed]:  [0.0] expected to be > than [0.0]:  
+      at line 72
+8/10 passed.
 
 
 
@@ -59,17 +62,20 @@ res://test/test_fsm.gd
 - test_09_nema_napada_dok_traje_stagger
     [Failed]:  ["Attack"] expected to equal ["Stagger"]:  
           at line 68
+- test_10_skok_iz_idle_ima_kontrolu_u_zraku
+    [Failed]:  [0.0] expected to be > than [0.0]:  
+          at line 72
 
 Totals
 ------
 Scripts               2
-Tests                18
+Tests                19
 Passing Tests        16
-Failing Tests         2
-Asserts           94/97
-Time              6.511s
+Failing Tests         3
+Asserts           94/98
+Time              6.51s
 
 
----- 2 failing tests ----
+---- 3 failing tests ----
 GUT 9.7.1:  https://github.com/bitwes/Gut/releases/tag/v9.7.1 is now available!
 

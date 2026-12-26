@@ -33,7 +33,10 @@ res://test/test_fsm.gd
 * test_07_napad_se_ne_ponavlja
 * test_08_nema_skoka_dok_traje_stagger
 * test_09_nema_napada_dok_traje_stagger
-9/9 passed.
+* test_10_skok_iz_idle_ima_kontrolu_u_zraku
+    [Failed]:  [0.0] expected to be > than [0.0]:  
+      at line 72
+9/10 passed.
 
 
 
@@ -42,15 +45,21 @@ res://test/test_fsm.gd
 = Run Summary
 ==============================================
 
+res://test/test_fsm.gd
+- test_10_skok_iz_idle_ima_kontrolu_u_zraku
+    [Failed]:  [0.0] expected to be > than [0.0]:  
+          at line 72
+
 Totals
 ------
 Scripts               2
-Tests                18
+Tests                19
 Passing Tests        18
-Asserts              97
-Time              6.517s
+Failing Tests         1
+Asserts           97/98
+Time              6.51s
 
 
----- All tests passed! ----
+---- 1 failing tests ----
 GUT 9.7.1:  https://github.com/bitwes/Gut/releases/tag/v9.7.1 is now available!
 

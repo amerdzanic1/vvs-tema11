@@ -58,11 +58,15 @@ func test_07_napad_se_ne_ponavlja():
 	assert_eq(sm.states_stack.size(), size)
 
 func test_08_nema_skoka_dok_traje_stagger():
-	sm._change_state("stagger")
+	press("simulate_damage")
 	press("jump")
 	assert_eq(name_now(), "Stagger")
 
 func test_09_nema_napada_dok_traje_stagger():
-	sm._change_state("stagger")
+	press("simulate_damage")
 	press("attack")
 	assert_eq(name_now(), "Stagger")
+
+func test_10_skok_iz_idle_ima_kontrolu_u_zraku():
+	press("jump")
+	assert_gt(sm.current_state.max_horizontal_speed, 0.0)
